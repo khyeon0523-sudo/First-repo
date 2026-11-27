@@ -1,0 +1,16 @@
+# 로그인 세션 (절대 공유 금지)
+naver-profile/
+
+# 실제 경로/설정 (사람마다 다름, 민감할 수 있음)
+config.json
+
+# 의존성
+node_modules/
+
+# 실행 중 생성되는 로그/리포트
+*.log
+run-report-*.txt
+
+# 실제 원고 샘플(가족/아기 관련 내용) — 로컬 테스트용으로만 두고 git에는 안 올림
+test/fixtures/
+

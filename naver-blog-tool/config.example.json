@@ -1,0 +1,6 @@
+{
+  "_comment": "이 파일을 config.json으로 복사해서 실제 경로로 바꿔줘. config.json은 git에 올라가지 않아.",
+  "postingRoot": "C:/Users/khyeo/OneDrive/바탕화면/[요나쿠]/포스팅",
+  "maxFoldersPerDay": 2,
+  "blogName": "월급쟁이의 육아일기"
+}

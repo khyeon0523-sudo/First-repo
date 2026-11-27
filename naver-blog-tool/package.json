@@ -1,0 +1,17 @@
+{
+  "name": "naver-blog-tool",
+  "version": "0.1.0",
+  "private": true,
+  "description": "네이버 블로그 원고를 에디터에 옮겨 임시저장까지만 자동으로 해주는 로컬 도구 (발행은 사람이 직접).",
+  "type": "commonjs",
+  "scripts": {
+    "login": "node scripts/naver_login.js",
+    "draft": "node scripts/naver_draft.js",
+    "status": "node scripts/naver_draft.js --status",
+    "probe": "node scripts/probe_editor.js",
+    "test": "node test/parse_manuscript.test.js"
+  },
+  "dependencies": {
+    "playwright": "^1.48.0"
+  }
+}
